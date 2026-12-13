@@ -1,0 +1,26 @@
+{
+  "slug": "SGS302",
+  "name": "SGS 302",
+  "version": "2.0.0",
+  "license": "GPL-3.0-or-later",
+  "brand": "Warrior Audio Labs",
+  "author": "Warrior Audio Labs",
+  "authorEmail": "",
+  "authorUrl": "https://github.com/warrior-audio-labs",
+  "pluginUrl": "https://github.com/warrior-audio-labs/SGS302",
+  "manualUrl": "https://github.com/warrior-audio-labs/SGS302",
+  "sourceUrl": "https://github.com/warrior-audio-labs/SGS302",
+  "donateUrl": "",
+  "changelogUrl": "",
+  "modules": [
+    {
+      "slug": "SGS302",
+      "name": "SGS 302",
+      "description": "Quad Function Generator \u2014 four trapezoid function generators in two pairs, in the Buchla 281e manner, accessible for RackAccess.",
+      "tags": [
+        "Envelope generator",
+        "Utility"
+      ]
+    }
+  ]
+}
